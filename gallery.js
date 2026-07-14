@@ -6701,7 +6701,7 @@ rtl.module("program",["System","Classes","SysUtils","Math","wasienv","Web","Brow
       var $Self = this;
       function DoStartWebAssembly() {
         pas.System.Writeln("Starting WebAssembly program from gallery.wasm");
-        $Self.StartWebAssembly("gallery.wasm?random_suffix_to_avoid_cache=CKWGJND683",true,rtl.createCallback($Self,"DoBeforeStart"),null);
+        $Self.StartWebAssembly("gallery.wasm?random_suffix_to_avoid_cache=L086",true,rtl.createCallback($Self,"DoBeforeStart"),null);
       };
       var Xhr = null;
       var ArrayResponse = null;
@@ -6728,7 +6728,7 @@ rtl.module("program",["System","Classes","SysUtils","Math","wasienv","Web","Brow
     this.DoRun = function () {
       var Xhr = null;
       var DataUrl = "";
-      DataUrl = "gallery_data.zip?random_suffix_to_avoid_cache=CKWGJND683";
+      DataUrl = "gallery_data.zip?random_suffix_to_avoid_cache=L086";
       pas.System.Writeln("Downloading application data from " + DataUrl);
       Xhr = new XMLHttpRequest();
       Xhr.open("GET",DataUrl);
